@@ -24,6 +24,20 @@ I build backend-heavy, multi-tenant systems — API architecture, database desig
 
 <br/>
 
+## Recent Projects
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [Student Management System](https://github.com/MarkLemute/Student-management-system) | A student information management application | JavaScript |
+| [Exam Script](https://github.com/MarkLemute/examScript) | Python scripts for exam-related workflows | Python |
+| [Student Dropout Prediction](https://github.com/MarkLemute/student-dropout-prediction) | A machine learning project for predicting student dropout risk | Python |
+| [Snake Game](https://github.com/MarkLemute/Snake_game) | A Python implementation of the classic Snake game | Python |
+| [Fish Pond](https://github.com/MarkLemute/fish_pond) | An interactive koi pond game | Python, Pygame |
+| [Bouncy](https://github.com/MarkLemute/bouncy) | A paddle-and-ball arcade game | Python, Pygame |
+| [Salon Management System](https://github.com/MarkLemute/salon-management-system) | Online appointment booking for salons | Django, MySQL, HTML |
+| [Imara ERP](https://github.com/MarkLemute/imara-erp) | HR and payroll ERP for Kenyan SMEs | Laravel 11 |
+
+<br/>
 ## Tech Stack
 
 **Languages**
